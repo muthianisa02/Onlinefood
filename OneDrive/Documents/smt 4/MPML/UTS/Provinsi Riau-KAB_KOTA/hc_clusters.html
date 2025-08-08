@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_d28e29133999516adbecc6fdba2dae17 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_d28e29133999516adbecc6fdba2dae17" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_d28e29133999516adbecc6fdba2dae17 = L.map(
+                "map_d28e29133999516adbecc6fdba2dae17",
+                {
+                    center: [0.5, 101.7],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 7,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_3059f34e2963875b85bc5625c50516f0 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_3059f34e2963875b85bc5625c50516f0.addTo(map_d28e29133999516adbecc6fdba2dae17);
+        
+    
+            var circle_marker_03f9f780ba149bff2d728266b0bcfa04 = L.circleMarker(
+                [-0.595, 101.565],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_d28e29133999516adbecc6fdba2dae17);
+        
+    
+        var popup_3673b8e8a69ca2fc94fb6f5b52407f15 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_02f258aae735bad11dc289a821e03504 = $(`<div id="html_02f258aae735bad11dc289a821e03504" style="width: 100.0%; height: 100.0%;">Kuantan Singingi<br>Cluster: 2</div>`)[0];
+                popup_3673b8e8a69ca2fc94fb6f5b52407f15.setContent(html_02f258aae735bad11dc289a821e03504);
+            
+        
+
+        circle_marker_03f9f780ba149bff2d728266b0bcfa04.bindPopup(popup_3673b8e8a69ca2fc94fb6f5b52407f15)
+        ;
+
+        
+    
+    
+            var circle_marker_a5e68760fdbc78eed0e80956e99414da = L.circleMarker(
+                [-0.74, 102.32],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_d28e29133999516adbecc6fdba2dae17);
+        
+    
+        var popup_7da1755c3c2aca0b48f5d32df34e44ae = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_80bdce1ec3965002331d9663739c6139 = $(`<div id="html_80bdce1ec3965002331d9663739c6139" style="width: 100.0%; height: 100.0%;">Indragiri Hulu<br>Cluster: 2</div>`)[0];
+                popup_7da1755c3c2aca0b48f5d32df34e44ae.setContent(html_80bdce1ec3965002331d9663739c6139);
+            
+        
+
+        circle_marker_a5e68760fdbc78eed0e80956e99414da.bindPopup(popup_7da1755c3c2aca0b48f5d32df34e44ae)
+        ;
+
+        
+    
+    
+            var circle_marker_4cd54e19f0bf7f62dd052379fcb9ef2d = L.circleMarker(
+                [-0.232, 103.034],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_d28e29133999516adbecc6fdba2dae17);
+        
+    
+        var popup_b4f29f27e1ca73520f6acc2e65222fff = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_444bf1b13f5c8c8263c824d708268337 = $(`<div id="html_444bf1b13f5c8c8263c824d708268337" style="width: 100.0%; height: 100.0%;">Indragiri Hilir<br>Cluster: 0</div>`)[0];
+                popup_b4f29f27e1ca73520f6acc2e65222fff.setContent(html_444bf1b13f5c8c8263c824d708268337);
+            
+        
+
+        circle_marker_4cd54e19f0bf7f62dd052379fcb9ef2d.bindPopup(popup_b4f29f27e1ca73520f6acc2e65222fff)
+        ;
+
+        
+    
+    
+            var circle_marker_429e94e535d29e5dd272650ebc3eb6ca = L.circleMarker(
+                [0.338, 102.433],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_d28e29133999516adbecc6fdba2dae17);
+        
+    
+        var popup_265680fdb63fea5bf59a950e7e3daa8e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_03e9bdcac1395fa8c1e328646c8fda96 = $(`<div id="html_03e9bdcac1395fa8c1e328646c8fda96" style="width: 100.0%; height: 100.0%;">Pelalawan<br>Cluster: 1</div>`)[0];
+                popup_265680fdb63fea5bf59a950e7e3daa8e.setContent(html_03e9bdcac1395fa8c1e328646c8fda96);
+            
+        
+
+        circle_marker_429e94e535d29e5dd272650ebc3eb6ca.bindPopup(popup_265680fdb63fea5bf59a950e7e3daa8e)
+        ;
+
+        
+    
+    
+            var circle_marker_0133c9acac17e23dee9296a0c4a2e47c = L.circleMarker(
+                [0.803, 102.004],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_d28e29133999516adbecc6fdba2dae17);
+        
+    
+        var popup_60b5cb0623369a7c8ce40b5a3677bf79 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dafbf376005930ec44ba886570937a48 = $(`<div id="html_dafbf376005930ec44ba886570937a48" style="width: 100.0%; height: 100.0%;">Siak<br>Cluster: 2</div>`)[0];
+                popup_60b5cb0623369a7c8ce40b5a3677bf79.setContent(html_dafbf376005930ec44ba886570937a48);
+            
+        
+
+        circle_marker_0133c9acac17e23dee9296a0c4a2e47c.bindPopup(popup_60b5cb0623369a7c8ce40b5a3677bf79)
+        ;
+
+        
+    
+    
+            var circle_marker_b5bf30f85b032eb992aad6ee59c36955 = L.circleMarker(
+                [0.332, 101.079],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_d28e29133999516adbecc6fdba2dae17);
+        
+    
+        var popup_b650d86dbcc75c6cfdbfc63bcdc380db = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e55ba3eeea52935c391151a95a478629 = $(`<div id="html_e55ba3eeea52935c391151a95a478629" style="width: 100.0%; height: 100.0%;">Kampar<br>Cluster: 2</div>`)[0];
+                popup_b650d86dbcc75c6cfdbfc63bcdc380db.setContent(html_e55ba3eeea52935c391151a95a478629);
+            
+        
+
+        circle_marker_b5bf30f85b032eb992aad6ee59c36955.bindPopup(popup_b650d86dbcc75c6cfdbfc63bcdc380db)
+        ;
+
+        
+    
+    
+            var circle_marker_5a80547a43076218a7285c998996f3a0 = L.circleMarker(
+                [1.07, 100.561],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_d28e29133999516adbecc6fdba2dae17);
+        
+    
+        var popup_746e740ba5d0e360edf363b9d39a5407 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_14abc29f2a71c3b0490b19801241a978 = $(`<div id="html_14abc29f2a71c3b0490b19801241a978" style="width: 100.0%; height: 100.0%;">Rokan Hulu<br>Cluster: 2</div>`)[0];
+                popup_746e740ba5d0e360edf363b9d39a5407.setContent(html_14abc29f2a71c3b0490b19801241a978);
+            
+        
+
+        circle_marker_5a80547a43076218a7285c998996f3a0.bindPopup(popup_746e740ba5d0e360edf363b9d39a5407)
+        ;
+
+        
+    
+    
+            var circle_marker_2760e9110cf707e7cc47ddee256ac2ad = L.circleMarker(
+                [1.48, 102.127],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_d28e29133999516adbecc6fdba2dae17);
+        
+    
+        var popup_392ff6e114a17c09b68312b55bdd6f10 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2af04eb6953ac584e63e855b74a239dc = $(`<div id="html_2af04eb6953ac584e63e855b74a239dc" style="width: 100.0%; height: 100.0%;">Bengkalis<br>Cluster: 1</div>`)[0];
+                popup_392ff6e114a17c09b68312b55bdd6f10.setContent(html_2af04eb6953ac584e63e855b74a239dc);
+            
+        
+
+        circle_marker_2760e9110cf707e7cc47ddee256ac2ad.bindPopup(popup_392ff6e114a17c09b68312b55bdd6f10)
+        ;
+
+        
+    
+    
+            var circle_marker_42c3e86e39e4a7116762165857641944 = L.circleMarker(
+                [2.05, 100.8],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_d28e29133999516adbecc6fdba2dae17);
+        
+    
+        var popup_84920fe0a69f14d006ea89bf5b6ff83c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6469f32c860d3da753ffdeb6f8721d1d = $(`<div id="html_6469f32c860d3da753ffdeb6f8721d1d" style="width: 100.0%; height: 100.0%;">Rokan Hilir<br>Cluster: 2</div>`)[0];
+                popup_84920fe0a69f14d006ea89bf5b6ff83c.setContent(html_6469f32c860d3da753ffdeb6f8721d1d);
+            
+        
+
+        circle_marker_42c3e86e39e4a7116762165857641944.bindPopup(popup_84920fe0a69f14d006ea89bf5b6ff83c)
+        ;
+
+        
+    
+    
+            var circle_marker_fb44cb68b17f232a04fbbe02a500f645 = L.circleMarker(
+                [0.95, 102.7],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_d28e29133999516adbecc6fdba2dae17);
+        
+    
+        var popup_6e03f0039027530bde1a3a1d8410c9d9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_62d2340a9f84e249c8821f1d811317a1 = $(`<div id="html_62d2340a9f84e249c8821f1d811317a1" style="width: 100.0%; height: 100.0%;">Kepulauan Meranti<br>Cluster: 0</div>`)[0];
+                popup_6e03f0039027530bde1a3a1d8410c9d9.setContent(html_62d2340a9f84e249c8821f1d811317a1);
+            
+        
+
+        circle_marker_fb44cb68b17f232a04fbbe02a500f645.bindPopup(popup_6e03f0039027530bde1a3a1d8410c9d9)
+        ;
+
+        
+    
+    
+            var layer_control_db7ad46bd8485100912d121b2dc14a89_layers = {
+                base_layers : {
+                    "openstreetmap" : tile_layer_3059f34e2963875b85bc5625c50516f0,
+                },
+                overlays :  {
+                },
+            };
+            let layer_control_db7ad46bd8485100912d121b2dc14a89 = L.control.layers(
+                layer_control_db7ad46bd8485100912d121b2dc14a89_layers.base_layers,
+                layer_control_db7ad46bd8485100912d121b2dc14a89_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_d28e29133999516adbecc6fdba2dae17);
+
+        
+</script>
+</html>
